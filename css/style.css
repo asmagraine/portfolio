@@ -272,3 +272,21 @@ footer {
     padding: 10px 12px;
   }
 }
+/* Le bouton du menu mobile : visible en bleu */
+.navbar-toggler {
+  color: var(--bleu-principal);
+  border: 2px solid var(--bleu-pastel);
+  border-radius: 12px;
+  padding: 6px 10px;
+}
+/* Le menu mobile ouvert : fond blanc, liens lisibles */
+.drawer {
+  background-color: var(--blanc);
+  color: var(--bleu-fonce);
+}
+
+.drawer .nav-link {
+  color: var(--bleu-fonce);
+  font-size: 20px;
+  padding: 12px 16px;
+}
