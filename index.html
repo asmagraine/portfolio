@@ -4,25 +4,34 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Asma Graine - Portfolio</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css">
   <link rel="stylesheet" href="css/style.css">
 </head>
+<body>
   <header>
-    <nav>
-      <a href="index.html">Asma Graine</a>
-      <ul>
-        <li><a href="index.html">Accueil</a></li>
-        <li><a href="projets.html">Projets</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
+    <nav class="navbar md:navbar-expand bg-1">
+      <a class="navbar-brand" href="index.html">Asma Graine</a>
+      <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <dialog class="drawer drawer-end" id="menu">
+        <div class="drawer-body">
+          <ul class="nav navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
+            <li class="nav-item"><a class="nav-link" href="projets.html">Projets</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          </ul>
+          <button id="bouton-mode-sombre" class="btn-solid theme-primary" type="button">Mode sombre</button>
+        </div>
+      </dialog>
     </nav>
   </header>
 
-  <main>
+  <main class="container">
     <section>
       <h1>Bienvenue dans mon portfolio</h1>
-      <p>Je m'appelle Asma Graine ,étudiante en Intelligence Artificielle à ECE Paris , je suis une passionnèe de tech avec un esprit créatif et une curiosité sans limite . J'aime transformer les idées en projets concrets, explorer de nouvelles possibilités et apprendre en expérimentant. Entre innovation, informatique et créativité , je suis toujours à la recherche du prochain défi à relever !</p>
+      <p>Je m'appelle Asma Graine, étudiante en Intelligence Artificielle à ECE Paris. Je suis une passionnée de tech, avec un esprit créatif et une curiosité sans limite. J'aime transformer les idées en projets concrets, explorer de nouvelles possibilités et apprendre en expérimentant. Entre innovation, informatique et créativité, je suis toujours à la recherche du prochain défi à relever.</p>
       <img src="assets/photo asma.jpg" alt="Photo d'Asma Graine" width="200">
-      <button id="bouton-mode-sombre" type="button">Mode sombre</button>
     </section>
 
     <section>
@@ -33,7 +42,7 @@
         <li>SQL</li>
         <li>C</li>
       </ul>
-      <a href="projets.html">Voir mes projets</a>
+      <a href="projets.html" class="btn-solid theme-primary">Voir mes projets</a>
     </section>
 
     <section>
@@ -50,7 +59,7 @@
           <td>2023</td>
         </tr>
         <tr>
-          <td>Classe préparatoires</td>
+          <td>Classe préparatoire</td>
           <td>Sciences et technologie</td>
           <td>2025</td>
         </tr>
@@ -62,6 +71,7 @@
     <p>© 2026 Asma Graine</p>
   </footer>
 
+  <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/js/bootstrap.bundle.min.js"></script>
   <script src="js/script.js"></script>
 </body>
 </html>

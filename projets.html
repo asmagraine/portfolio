@@ -4,46 +4,67 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Projets - Asma Graine</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
   <header>
-    <nav>
-      <a href="index.html">Asma Graine</a>
-      <ul>
-        <li><a href="index.html">Accueil</a></li>
-        <li><a href="projets.html">Projets</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
+    <nav class="navbar md:navbar-expand bg-1">
+      <a class="navbar-brand" href="index.html">Asma Graine</a>
+      <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <dialog class="drawer drawer-end" id="menu">
+        <div class="drawer-body">
+          <ul class="nav navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
+            <li class="nav-item"><a class="nav-link" href="projets.html">Projets</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          </ul>
+          <button id="bouton-mode-sombre" class="btn-solid theme-primary" type="button">Mode sombre</button>
+        </div>
+      </dialog>
     </nav>
   </header>
 
   <main>
-    <section>
+    <section class="container">
       <h1>Mes projets</h1>
       <p>Voici trois projets que j'ai réalisés pendant mes études.</p>
     </section>
 
-    <section>
-      <article>
-        <h2>Robot de labyrinthe - PollyMaze</h2>
-        <p>Compétition de robotique à Polytechnique Alger : j'ai conçu un robot capable de sortir d'un labyrinthe en un minimum de temps. Le robot détecte les murs, choisit son chemin et avance jusqu'à la sortie.</p>
-        <p>Technologies : Python, Arduino</p>
-      </article>
-
-      <article>
-        <h2>Projet final Linux, GitHub et Docker</h2>
-        <p>Projet en équipe avec Liza : nous avons déployé un site web avec Docker, écrit des scripts Bash de déploiement et de statistiques, et travaillé sur GitHub avec des issues, des branches et des pull requests relues avant fusion.</p>
-        <p>Technologies : Linux, GitHub, Docker, Bash</p>
-        <a href="https://github.com/Asma-Liza/projet-final">Voir le dépôt GitHub</a>
-      </article>
-
-      <article>
-        <h2>Portfolio personnel</h2>
-        <p>Ce site : un portfolio de trois pages, Accueil, Projets et Contact, avec une barre de navigation, un formulaire de contact et un bouton mode sombre, mis en ligne avec GitHub Pages.</p>
-        <p>Technologies : HTML, CSS, Bootstrap, JavaScript</p>
-        <a href="index.html">Voir la page Accueil</a>
-      </article>
+    <section class="container">
+      <div class="row gy-5">
+        <div class="col-12 md:col-4">
+          <article class="card h-100">
+            <div class="card-body">
+              <h2 class="card-title">Robot de labyrinthe - PollyMaze</h2>
+              <p class="card-text">Compétition de robotique à Polytechnique Alger : j'ai conçu un robot capable de sortir d'un labyrinthe en un minimum de temps. Le robot détecte les murs, choisit son chemin et avance jusqu'à la sortie.</p>
+              <p class="card-text">Technologies : Python, Arduino</p>
+            </div>
+          </article>
+        </div>
+        <div class="col-12 md:col-4">
+          <article class="card h-100">
+            <div class="card-body">
+              <h2 class="card-title">Projet final Linux, GitHub et Docker</h2>
+              <p class="card-text">Projet en équipe avec Liza : nous avons déployé un site web avec Docker, écrit des scripts Bash de déploiement et de statistiques, et travaillé sur GitHub avec des issues, des branches et des pull requests relues avant fusion.</p>
+              <p class="card-text">Technologies : Linux, GitHub, Docker, Bash</p>
+              <a href="https://github.com/Asma-Liza/projet-final" class="btn-solid theme-primary">Voir le dépôt GitHub</a>
+            </div>
+          </article>
+        </div>
+        <div class="col-12 md:col-4">
+          <article class="card h-100">
+            <div class="card-body">
+              <h2 class="card-title">Portfolio personnel</h2>
+              <p class="card-text">Ce site : un portfolio de trois pages, Accueil, Projets et Contact, avec une barre de navigation, un formulaire de contact et un bouton mode sombre, mis en ligne avec GitHub Pages.</p>
+              <p class="card-text">Technologies : HTML, CSS, Bootstrap, JavaScript</p>
+              <a href="index.html" class="btn-solid theme-primary">Voir la page Accueil</a>
+            </div>
+          </article>
+        </div>
+      </div>
     </section>
   </main>
 
@@ -51,6 +72,7 @@
     <p>© 2026 Asma Graine</p>
   </footer>
 
+  <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/js/bootstrap.bundle.min.js"></script>
   <script src="js/script.js"></script>
 </body>
 </html>
