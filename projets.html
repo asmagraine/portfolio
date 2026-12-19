@@ -21,7 +21,6 @@
             <li class="nav-item"><a class="nav-link" href="projets.html">Projets</a></li>
             <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
           </ul>
-          <button id="bouton-mode-sombre" class="btn-solid theme-primary" type="button">Mode sombre</button>
         </div>
       </dialog>
     </nav>
@@ -29,38 +28,108 @@
 
   <main>
     <section class="container">
-      <h1>Mes projets</h1>
-      <p>Voici trois projets que j'ai réalisés pendant mes études.</p>
+      <h1 class="titre-bleu">Mes projets</h1>
+      <p>Voici quatre projets que j'ai réalisés pendant mes études. Clique sur Détails pour en savoir plus sur chaque projet.</p>
     </section>
 
     <section class="container">
       <div class="row gy-5">
-        <div class="col-12 md:col-4">
+        <div class="col-12 md:col-6">
           <article class="card h-100">
             <div class="card-body">
-              <h2 class="card-title">Robot de labyrinthe - PollyMaze</h2>
-              <p class="card-text">Compétition de robotique à Polytechnique Alger : j'ai conçu un robot capable de sortir d'un labyrinthe en un minimum de temps. Le robot détecte les murs, choisit son chemin et avance jusqu'à la sortie.</p>
-              <p class="card-text">Technologies : Python, Arduino</p>
+              <h2 class="card-title">Enpracingteam – Voiture de compétition</h2>
+              <p class="card-text">Participation à un projet d'ingénierie automobile au sein de l'équipe Enpracingteam de l'École Nationale Polytechnique d'Alger, dans le cadre de la compétition Formula Student. L'objectif était de concevoir et de réaliser une voiture de compétition en collaboration avec une équipe multidisciplinaire.</p>
+              <button id="bouton-enpracing" class="btn-solid theme-primary" type="button">Détails</button>
+              <div id="details-enpracing" class="details">
+                <h3>Enpracingteam – Voiture de compétition</h3>
+                <p class="card-text"><strong>Missions réalisées :</strong></p>
+                <ul>
+                  <li>Participation à la conception d'une voiture de compétition.</li>
+                  <li>Contribution aux différentes étapes de réalisation du véhicule.</li>
+                  <li>Collaboration avec des étudiants de différentes spécialités.</li>
+                  <li>Participation à la préparation du véhicule pour la compétition.</li>
+                  <li>Contribution à un projet alliant innovation, ingénierie et travail d'équipe.</li>
+                </ul>
+                <p class="card-text"><strong>Technologies et outils :</strong> outils de conception mécanique (SolidWorks), équipements de fabrication et d'assemblage, outils de mesure et de contrôle technique.</p>
+                <p class="card-text"><strong>Compétences développées :</strong> ingénierie, conception, travail en équipe, gestion de projet, créativité, innovation et résolution de problèmes techniques.</p>
+                <p class="card-text"><strong>Distinction :</strong> Prix « Best Car for a First Participation » lors de la participation à Silverstone.</p>
+                <button id="fermer-enpracing" class="btn-solid theme-primary" type="button">Fermer</button>
+              </div>
             </div>
           </article>
         </div>
-        <div class="col-12 md:col-4">
+
+        <div class="col-12 md:col-6">
           <article class="card h-100">
             <div class="card-body">
-              <h2 class="card-title">Projet final Linux, GitHub et Docker</h2>
-              <p class="card-text">Projet en équipe avec Liza : nous avons déployé un site web avec Docker, écrit des scripts Bash de déploiement et de statistiques, et travaillé sur GitHub avec des issues, des branches et des pull requests relues avant fusion.</p>
-              <p class="card-text">Technologies : Linux, GitHub, Docker, Bash</p>
-              <a href="https://github.com/Asma-Liza/projet-final" class="btn-solid theme-primary">Voir le dépôt GitHub</a>
+              <h2 class="card-title">Projet DevOps – Déploiement et automatisation d'un site web</h2>
+              <p class="card-text">Réalisation d'un projet collaboratif avec Liza dans le cadre du projet final de Bachelor Intelligence Artificielle. L'objectif était de développer, conteneuriser et déployer un site web tout en appliquant les bonnes pratiques de gestion de versions et de travail en équipe.</p>
+              <button id="bouton-devops" class="btn-solid theme-primary" type="button">Détails</button>
+              <div id="details-devops" class="details">
+                <h3>Projet DevOps – Déploiement et automatisation d'un site web</h3>
+                <p class="card-text"><strong>Missions réalisées :</strong></p>
+                <ul>
+                  <li>Développement et structuration d'un site web.</li>
+                  <li>Création d'un environnement de déploiement avec Docker.</li>
+                  <li>Écriture de scripts Bash pour automatiser le déploiement et générer des statistiques.</li>
+                  <li>Gestion du code source avec Git et GitHub.</li>
+                  <li>Organisation du travail à travers les branches, les issues et les pull requests.</li>
+                  <li>Réalisation de revues de code et résolution de conflits avant fusion.</li>
+                </ul>
+                <p class="card-text"><strong>Technologies :</strong> Linux (Ubuntu WSL2), Git, GitHub, Docker, Bash, HTML, CSS.</p>
+                <p class="card-text"><strong>Compétences développées :</strong> DevOps, administration Linux, automatisation, gestion de versions, collaboration et résolution de problèmes techniques.</p>
+                <p><a href="https://github.com/Asma-Liza/projet-final" class="btn-solid theme-primary">Voir le dépôt GitHub</a></p>
+                <button id="fermer-devops" class="btn-solid theme-primary" type="button">Fermer</button>
+              </div>
             </div>
           </article>
         </div>
-        <div class="col-12 md:col-4">
+
+        <div class="col-12 md:col-6">
           <article class="card h-100">
             <div class="card-body">
-              <h2 class="card-title">Portfolio personnel</h2>
-              <p class="card-text">Ce site : un portfolio de trois pages, Accueil, Projets et Contact, avec une barre de navigation, un formulaire de contact et un bouton mode sombre, mis en ligne avec GitHub Pages.</p>
-              <p class="card-text">Technologies : HTML, CSS, Bootstrap, JavaScript</p>
-              <a href="index.html" class="btn-solid theme-primary">Voir la page Accueil</a>
+              <h2 class="card-title">PollyMaze – Robot autonome de résolution de labyrinthe</h2>
+              <p class="card-text">Participation à une compétition de robotique organisée à l'École Nationale Polytechnique d'Alger. Le projet consistait à concevoir et programmer un robot autonome capable d'explorer un labyrinthe, de détecter les obstacles et de déterminer un chemin vers la sortie dans un temps minimal.</p>
+              <button id="bouton-pollymaze" class="btn-solid theme-primary" type="button">Détails</button>
+              <div id="details-pollymaze" class="details">
+                <h3>PollyMaze – Robot autonome de résolution de labyrinthe</h3>
+                <p class="card-text"><strong>Fonctionnalités principales :</strong></p>
+                <ul>
+                  <li>Détection des murs et des obstacles à l'aide de capteurs.</li>
+                  <li>Prise de décision et sélection du chemin.</li>
+                  <li>Navigation autonome dans le labyrinthe.</li>
+                  <li>Optimisation du parcours pour atteindre la sortie rapidement.</li>
+                </ul>
+                <p class="card-text"><strong>Technologies :</strong> Python, Arduino.</p>
+                <p class="card-text"><strong>Compétences développées :</strong> robotique, algorithmique, programmation embarquée, résolution de problèmes et travail en équipe.</p>
+                <button id="fermer-pollymaze" class="btn-solid theme-primary" type="button">Fermer</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-12 md:col-6">
+          <article class="card h-100">
+            <div class="card-body">
+              <h2 class="card-title">Développement Web – Création d'un portfolio personnel</h2>
+              <p class="card-text">Conception et développement d'un portfolio personnel de trois pages permettant de présenter mon parcours, mes compétences et mes réalisations. Le site propose une interface moderne et responsive, avec une navigation fluide et des fonctionnalités interactives.</p>
+              <button id="bouton-portfolio" class="btn-solid theme-primary" type="button">Détails</button>
+              <div id="details-portfolio" class="details">
+                <h3>Développement Web – Création d'un portfolio personnel</h3>
+                <p class="card-text"><strong>Missions réalisées :</strong></p>
+                <ul>
+                  <li>Conception et développement de trois pages : Accueil, Projets et Contact.</li>
+                  <li>Création d'une barre de navigation pour faciliter l'accès aux différentes sections.</li>
+                  <li>Développement d'un formulaire de contact interactif.</li>
+                  <li>Intégration de fonctionnalités dynamiques avec JavaScript.</li>
+                  <li>Utilisation de Bootstrap pour structurer et adapter l'interface aux différents écrans.</li>
+                  <li>Hébergement et mise en ligne du site avec GitHub Pages.</li>
+                </ul>
+                <p class="card-text"><strong>Technologies :</strong> HTML5, CSS3, Bootstrap, JavaScript, GitHub Pages.</p>
+                <p class="card-text"><strong>Compétences développées :</strong> développement front-end, intégration web, responsive design, programmation JavaScript, conception d'interfaces utilisateur et gestion de projet web.</p>
+                <p><a href="index.html" class="btn-solid theme-primary">Voir la page Accueil</a></p>
+                <button id="fermer-portfolio" class="btn-solid theme-primary" type="button">Fermer</button>
+              </div>
             </div>
           </article>
         </div>

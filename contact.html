@@ -21,7 +21,6 @@
             <li class="nav-item"><a class="nav-link" href="projets.html">Projets</a></li>
             <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
           </ul>
-          <button id="bouton-mode-sombre" class="btn-solid theme-primary" type="button">Mode sombre</button>
         </div>
       </dialog>
     </nav>
@@ -29,35 +28,42 @@
 
   <main class="container">
     <section>
-      <h1>Contact</h1>
-      <p>Vous pouvez me contacter avec ce formulaire ou retrouver mon travail sur GitHub et LinkedIn.</p>
-      <ul>
-        <li><a href="https://github.com/asmagraine">Mon GitHub : asmagraine</a></li>
-        <li><a href="https://www.linkedin.com/in/asma-graine-2ba0a3392">Mon LinkedIn : Asma Graine</a></li>
-        <li><a href="tel:+33758392781">Mon téléphone : 07 58 39 27 81</a></li>
-        <li><a href="mailto:asmagraine9@gmail.com">Mon e-mail : asmagraine9@gmail.com</a></li>
-        <li><a href="projets.html">Voir mes projets</a></li>
-      </ul>
+      <h1 class="titre-bleu">Contact</h1>
     </section>
 
-    <section>
-      <h2>Envoyer un message</h2>
-      <form class="d-flex flex-column gap-5">
-        <div class="form-field">
-          <label for="nom" class="form-label">Votre nom</label>
-          <input type="text" class="form-control" id="nom" name="nom" required>
-        </div>
-        <div class="form-field">
-          <label for="email" class="form-label">Votre e-mail</label>
-          <input type="email" class="form-control" id="email" name="email" required>
-        </div>
-        <div class="form-field">
-          <label for="message" class="form-label">Votre message</label>
-          <textarea class="form-control" id="message" name="message" rows="5" required></textarea>
-        </div>
-        <button type="submit" class="btn-solid theme-primary align-self-end">Envoyer</button>
-      </form>
-    </section>
+    <div class="row">
+      <section class="col-12 md:col-6">
+        <h2>Envoyer un message</h2>
+        <p>Vous pouvez me contacter avec ce formulaire.</p>
+        <form class="d-flex flex-column gap-5">
+          <div class="form-field">
+            <label for="nom" class="form-label">Votre nom</label>
+            <input type="text" class="form-control" id="nom" name="nom" required>
+          </div>
+          <div class="form-field">
+            <label for="email" class="form-label">Votre e-mail</label>
+            <input type="email" class="form-control" id="email" name="email" required>
+          </div>
+          <div class="form-field">
+            <label for="message" class="form-label">Votre message</label>
+            <textarea class="form-control" id="message" name="message" rows="5" required></textarea>
+          </div>
+          <button type="submit" class="btn-solid theme-primary align-self-end">Envoyer</button>
+        </form>
+      </section>
+
+      <section class="col-12 md:col-6">
+        <h2>Mes liens</h2>
+        <p>Vous pouvez aussi retrouver mon travail sur GitHub et LinkedIn, ou me joindre directement.</p>
+        <ul class="liens-contact">
+          <li><span class="titre-lien">Mon GitHub</span> <a href="https://github.com/asmagraine">https://github.com/asmagraine</a></li>
+          <li><span class="titre-lien">Mon LinkedIn</span> <a href="https://www.linkedin.com/in/asma-graine-2ba0a3392">https://www.linkedin.com/in/asma-graine-2ba0a3392</a></li>
+          <li><span class="titre-lien">Mon téléphone</span> <a href="tel:+33758392781">07 58 39 27 81</a></li>
+          <li><span class="titre-lien">Mon e-mail</span> <a href="mailto:asmagraine9@gmail.com">asmagraine9@gmail.com</a></li>
+        </ul>
+        <p><a href="projets.html" class="btn-solid theme-primary">Voir mes projets</a></p>
+      </section>
+    </div>
   </main>
 
   <footer>

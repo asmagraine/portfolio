@@ -1,58 +1,274 @@
-* {
-    box-sizing: border-box;
-    margin: 0;
-    padding: 0;
+/* Mes couleurs, comme dans mon design */
+:root {
+  --bleu-clair: #DCEBFF;
+  --bleu-pastel: #A9CCFF;
+  --bleu-principal: #2878D0;
+  --bleu-fonce: #102653;
+  --blanc: #FFFFFF;
+  --bs-primary-base: #2878D0;
 }
 
+/* Box model du cours */
+* {
+  box-sizing: border-box;
+}
 
 body {
-    font-family: Arial, Helvetica, sans-serif;
-    background-color: var(--fonddepage);
+  background-color: var(--blanc);
+  color: var(--bleu-fonce);
+  font-family: Arial, sans-serif;
+  margin: 0;
+  line-height: 1.6;
 }
 
-.projets {
-    border: #c1c1c1 solid 2px;
-    border-radius: 10px;
-    margin: 20px;
-    padding: 20px;
+/* La barre de navigation */
+.navbar {
+  background-color: var(--blanc);
+  border-bottom: 2px solid var(--bleu-clair);
+  padding: 12px 24px;
 }
 
-.projets h3 {
-    color: rgb(164, 5, 95);
+.navbar-brand {
+  color: var(--bleu-principal);
+  font-size: 24px;
+  font-weight: bold;
 }
 
-#projetimportant {
-    background-color:rgb(249, 225, 195);
+.nav-link {
+  color: var(--bleu-fonce);
+  border-radius: 20px;
+  padding: 8px 16px;
 }
 
-li {
-    display: inline-block;
-    margin-right: 20px;
+.nav-link:hover {
+  background-color: var(--bleu-clair);
+  color: var(--bleu-principal);
 }
 
-button {
-    background-color: rgb(232, 132, 252);
-    color: #FFFFFF;
-    padding: 5px 10px;
-    border-radius: 7px;
-    border: none;
+main {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 32px 16px;
 }
 
-button:hover {
-    background-color: rgb(99, 40, 110);
-    cursor: pointer;
-}
-
-header {
-    background-color: rgb(242, 87, 193);
-    color: aliceblue;
-}
-
-nav a {
-    color: #FFFFFF;
-    text-decoration: none;
+section {
+  margin-bottom: 40px;
 }
 
 h1 {
-    text-align: center;
+  color: var(--bleu-fonce);
+  font-size: 44px;
+  margin-bottom: 16px;
+}
+
+h2 {
+  color: var(--bleu-fonce);
+  font-weight: bold;
+  margin-bottom: 16px;
+}
+
+p {
+  color: var(--bleu-fonce);
+  max-width: 700px;
+}
+
+/* Page Accueil */
+.titre-bleu {
+  color: var(--bleu-principal);
+  font-size: 38px;
+  white-space: nowrap;
+}
+
+.presentation {
+  background-color: var(--bleu-clair);
+  border: 2px solid var(--bleu-pastel);
+  border-radius: 20px;
+  padding: 20px;
+}
+
+.photo {
+  text-align: center;
+}
+
+/* Ma photo en cercle, avec un cadre bleu pastel */
+.photo img {
+  width: 300px;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 6px solid var(--bleu-pastel);
+  padding: 4px;
+  margin-top: 16px;
+}
+
+/* Flexbox : mes compétences en ligne */
+main ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  list-style: none;
+  padding: 0;
+}
+
+main ul li {
+  background-color: var(--bleu-clair);
+  color: var(--bleu-fonce);
+  border-radius: 20px;
+  padding: 8px 18px;
+  font-weight: bold;
+}
+
+main ul li a {
+  color: var(--bleu-principal);
+  text-decoration: none;
+}
+
+/* Les cartes de projets : fond bleu clair, texte bleu foncé lisible */
+.card {
+  background-color: var(--bleu-clair);
+  color: var(--bleu-fonce);
+  border: none;
+  border-radius: 20px;
+  padding: 8px;
+}
+
+.card-title {
+  color: var(--bleu-fonce);
+  font-weight: bold;
+}
+
+.card-text {
+  color: var(--bleu-fonce);
+}
+
+/* Les détails des projets : une petite page au centre de l'écran */
+.details {
+  display: none;
+}
+
+.details.visible {
+  display: block;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 90%;
+  max-width: 600px;
+  max-height: 80%;
+  overflow-y: auto;
+  background-color: var(--blanc);
+  color: var(--bleu-fonce);
+  border: 3px solid var(--bleu-pastel);
+  border-radius: 20px;
+  padding: 24px;
+  z-index: 10;
+}
+
+.details h3 {
+  color: var(--bleu-principal);
+  font-weight: bold;
+}
+
+.details ul {
+  display: block;
+  list-style: disc;
+  padding-left: 20px;
+}
+
+.details ul li {
+  background-color: var(--blanc);
+  color: var(--bleu-fonce);
+  border-radius: 0;
+  padding: 2px 0;
+  font-weight: normal;
+}
+
+/* Le formulaire de contact : champs blancs, texte lisible */
+.form-label {
+  color: var(--bleu-fonce);
+  font-weight: bold;
+}
+
+.form-control {
+  background-color: var(--blanc);
+  color: var(--bleu-fonce);
+  border: 2px solid var(--bleu-pastel);
+  border-radius: 12px;
+  padding: 10px;
+}
+
+/* Mes liens de contact : titre en bulle bleue, lien en noir */
+.liens-contact {
+  display: block;
+}
+
+.liens-contact li {
+  background-color: var(--blanc);
+  border-radius: 0;
+  padding: 8px 0;
+  font-weight: normal;
+}
+
+.titre-lien {
+  background-color: var(--bleu-clair);
+  color: var(--bleu-principal);
+  border-radius: 20px;
+  padding: 6px 16px;
+  font-weight: bold;
+}
+
+.liens-contact a {
+  color: #000000;
+  text-decoration: none;
+}
+
+/* Mon tableau de parcours */
+table {
+  border-collapse: collapse;
+  width: 100%;
+  max-width: 700px;
+}
+
+th {
+  background-color: var(--bleu-principal);
+  color: var(--blanc);
+}
+
+th, td {
+  border: 1px solid var(--bleu-pastel);
+  padding: 10px;
+  text-align: left;
+}
+
+footer {
+  background-color: var(--bleu-clair);
+  color: var(--bleu-fonce);
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+}
+
+/* Adaptation mobile : petits écrans */
+@media (max-width: 768px) {
+  main {
+    padding: 20px 12px;
+  }
+
+  h1 {
+    font-size: 30px;
+  }
+
+  .titre-bleu {
+    font-size: 26px;
+    white-space: normal;
+  }
+
+  .photo img {
+    width: 200px;
+    height: 200px;
+  }
+
+  .navbar {
+    padding: 10px 12px;
+  }
 }
